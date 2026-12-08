@@ -1,6 +1,8 @@
 name: Sync Notion images
 
 on:
+  schedule:
+    - cron: '13,43 * * * *'
   workflow_dispatch:
     inputs:
       article:
@@ -21,6 +23,8 @@ jobs:
     timeout-minutes: 20
     env:
       NOTION_SYNC_ARTICLE: ${{ inputs.article }}
+      # Scan posts published or updated since the rollout.
+      NOTION_SYNC_SINCE: '1796731164115'
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
