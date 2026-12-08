@@ -49,13 +49,13 @@ def publish(message, *paths):
     raise RuntimeError("Unable to publish to the gallery's main branch")
 
 
-def request(url):
-    return urlopen(Request(url, headers={"User-Agent": "mcoi-top-notion-image-sync"}), timeout=20)
+def request(url, *, timeout=20):
+    return urlopen(Request(url, headers={"User-Agent": "mcoi-top-notion-image-sync"}), timeout=timeout)
 
 
 def read_feed(slug=None):
     url = FEED if slug is None else FEED + "?" + urlencode({"slug": slug})
-    with request(url) as response:
+    with request(url, timeout=55) as response:
         if response.geturl() != url:
             raise ValueError("Unexpected image feed redirect")
         return json.load(response)
