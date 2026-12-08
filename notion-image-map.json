@@ -1,5 +1,10 @@
 {
-  "images": {},
-  "posts": {},
+  "images": {
+    "/image/attachment%3A08cb644c-5183-4161-9d96-2f5108455fca%3A08cb644c-5183-4161-9d96-2f5108455fca.png": "https://cdn.jsdmirror.com/gh/LZJ-I/picx-images-hosting@752def787a1842d1755479abf0c054cce0bbaf54/images/notion-sync/0797079d88b5faf57d91b8dfa332918d0896b5a8cf4e5ca3c7613fd79baf5a61.webp",
+    "/image/attachment%3A61bc01b9-d7df-4deb-b360-35cb7534d628%3A61bc01b9-d7df-4deb-b360-35cb7534d628.png": "https://cdn.jsdmirror.com/gh/LZJ-I/picx-images-hosting@752def787a1842d1755479abf0c054cce0bbaf54/images/notion-sync/2d7fe5a502932ff64cda1bfba1b074c77fa4dc1e87642e65460ed93016ff734a.webp"
+  },
+  "posts": {
+    "article/Post-wsl-ubuntu24-esp32-vscode-idf": 1775282195986
+  },
   "version": 1
 }
